@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">JobFinder Pro</string>
+    <string name="find_your_dream_job">Trouvez l\'emploi de vos rêves</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_profile">Profil</string>
+    
+    <!-- Recherche -->
+    <string name="search">Rechercher</string>
+    <string name="search_hint">Rechercher un emploi, une entreprise…</string>
+    <string name="loading">Chargement…</string>
+    <string name="no_results">Aucun résultat</string>
+    <string name="one_result">1 offre trouvée</string>
+    <string name="results_count">%d offres trouvées</string>
+    <string name="no_jobs_found">Aucune offre trouvée</string>
+    <string name="try_different_search">Essayez avec d\'autres mots-clés</string>
+    
+    <!-- Types de contrat -->
+    <string name="contract_cdi">CDI</string>
+    <string name="contract_cdd">CDD</string>
+    <string name="contract_stage">Stage</string>
+    <string name="contract_teletravail">Télétravail</string>
+    <string name="contract_type">Type de contrat</string>
+    
+    <!-- Favoris -->
+    <string name="favorites">Favoris</string>
+    <string name="no_favorites">Aucun favori</string>
+    <string name="one_favorite">1 favori</string>
+    <string name="favorites_count">%d favoris</string>
+    <string name="add_to_favorites">Ajouter aux favoris</string>
+    <string name="remove_from_favorites">Retirer des favoris</string>
+    <string name="added_to_favorites">Ajouté aux favoris</string>
+    <string name="removed_from_favorites">Retiré des favoris</string>
+    <string name="no_favorites_yet">Pas encore de favoris</string>
+    <string name="add_favorites_hint">Appuyez sur le cœur pour sauvegarder les offres qui vous intéressent</string>
+    
+    <!-- Détail offre -->
+    <string name="salary">Salaire</string>
+    <string name="published">Date de publication</string>
+    <string name="published_on">Publiée le %s</string>
+    <string name="description">Description du poste</string>
+    <string name="company_logo">Logo de l\'entreprise</string>
+    <string name="apply_now">Postuler maintenant</string>
+    <string name="application_sent">Votre candidature a été envoyée à %s !</string>
+    <string name="share">Partager</string>
+    <string name="share_via">Partager via</string>
+    <string name="share_text">Découvrez cette offre : %1$s chez %2$s à %3$s - JobFinder Pro</string>
+    
+    <!-- Profil -->
+    <string name="edit_profile">Modifier le profil</string>
+    <string name="applications">Candidatures</string>
+    <string name="viewed_offers">Offres vues</string>
+    <string name="settings">Paramètres</string>
+    <string name="preferences">Préférences</string>
+    <string name="help">Aide et support</string>
+    <string name="logout">Déconnexion</string>
+    <string name="logout_message">Vous avez été déconnecté</string>
+    <string name="feature_coming_soon">Fonctionnalité bientôt disponible</string>
+</resources>
